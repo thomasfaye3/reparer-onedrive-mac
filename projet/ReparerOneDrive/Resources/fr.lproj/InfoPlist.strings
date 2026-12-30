@@ -1,0 +1,3 @@
+/* Nom affiché. Le fichier .app reste sans accent (voir scripts/build-app.sh). */
+"CFBundleDisplayName" = "Réparer OneDrive";
+"CFBundleName" = "Réparer OneDrive";
